@@ -2,8 +2,9 @@
 .env
 __pycahce__
 .idea
-main.py
 claim_auto_001.pdf
 claim_health_002.pdf
 claims.csv
 output.json
+model.pkl
+claims_ml.csv
